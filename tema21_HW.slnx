@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="tema21_HW/tema21_HW.vcxproj" Id="e9c03005-7b2f-4a78-bfe0-8450e4e415fe" />
+</Solution>
