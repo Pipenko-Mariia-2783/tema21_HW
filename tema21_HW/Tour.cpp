@@ -131,7 +131,7 @@ void Tour::set_name_of_country(const char* Newname_of_country)
 	int size = strlen(Newname_of_country) + 1;
 	name_of_country = new char[size];
 
-	strcpy_s(name_of_tour, size, Newname_of_country);
+	strcpy_s(name_of_country, size, Newname_of_country);
 }
 
 void Tour::set_price_for_day(double price_for_day)
